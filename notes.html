@@ -29,10 +29,12 @@
         <p class="eyebrow">Class Notes</p>
         <h1>Lecture Notes and Slides</h1>
         <p class="intro">Lecture materials, examples, and supporting files will be organized here as the semester progresses.</p>
-        <aside class="exam-notice" aria-labelledby="midterm-reminder">
-          <h2 id="midterm-reminder">Midterm Exam</h2>
-          <p class="exam-notice-date"><time datetime="2026-10-27">Tuesday, October 27, 2026</time></p>
-          <p>Week 8 review: normalization, DDL, DML, and simple joins.</p>
+        <aside class="exam-notice" aria-labelledby="final-exam-reminder">
+          <h2 id="final-exam-reminder">Final Exam</h2>
+          <p><strong>CSCI-UA 60-001 (8915):</strong> Database Design and Implement (Lecture)</p>
+          <p class="exam-notice-date"><time datetime="2026-12-17T12:00:00-05:00">Thursday, December 17, 2026, 12:00–1:50 PM</time></p>
+          <p><strong>Location:</strong> 238 Thompson St (GCASL), Room 361</p>
+          <p>See Albert for more details.</p>
         </aside>
       </div>
     </section>
@@ -597,19 +599,59 @@
         </section>
       </article>
       <article class="panel">
-        <h2>Week 9: Midterm and SQL Review</h2>
+        <h2>Week 9: Midterm and Group Project Milestone 2</h2>
         <section class="note-subsection" aria-labelledby="week-9-class-16">
           <h3 id="week-9-class-16">Class 16: Midterm Exam</h3>
           <p><strong>Midterm exam:</strong> Tuesday, <time datetime="2026-10-27">October 27, 2026</time>. The exam will be proctored in class.</p>
           <p><strong>Reminder:</strong> Install Respondus before the exam and confirm that it works on your device.</p>
         </section>
         <section class="note-subsection" aria-labelledby="week-9-class-17">
-          <h3 id="week-9-class-17">Class 17: SQL Wildcards, Exercises, and Joins</h3>
+          <h3 id="week-9-class-17">Class 17: Group Project Milestone 2 and Website Wireframing</h3>
+          <p><strong>Milestone 2 due date:</strong> <time datetime="2026-11-19">Thursday, November 19, 2026</time>.</p>
+          <h4>Milestone 2 checklist</h4>
+          <ol>
+            <li><strong>Database implementation:</strong> Create the database from your ERD. All tables should be normalized to Third Normal Form (3NF).</li>
+            <li><strong>DDL and DML:</strong> Include the statements used to create the schema and populate the tables.</li>
+            <li><strong>Meaningful data:</strong> Populate the database with enough realistic data to support analysis. Minimal or trivial datasets are not sufficient. As a guideline, B-level work should represent at least one quarter of activity; A-level work should show additional depth, realism, or complexity.</li>
+            <li><strong>Proposed queries:</strong> Identify the questions your database will answer and draft the SQL needed to answer them. Queries should use aggregation, grouping, or joins across multiple tables; simply listing records from a table does not qualify.</li>
+            <li><strong>Interpretation:</strong> Explain what each query reveals and why the result would be difficult to determine without a database.</li>
+            <li><strong>Website wireframe:</strong> Sketch the site structure, page layout, navigation, and the interfaces through which users will view or interact with database information.</li>
+          </ol>
+          <p>The appropriate number of records depends on your data model. Ask the instructor if your team is unsure whether its dataset is sufficiently substantial.</p>
+          <h4>Design inspiration</h4>
+          <p>Before sketching, begin imagining what your database application could look and feel like. Explore the sites below and pay attention to layout, typography, color, navigation, information hierarchy, and interaction. Identify ideas that could help users understand and work with your team's data; the goal is inspiration, not imitation.</p>
+          <p><strong>These sophisticated professional applications do not represent the expected scope of a student project.</strong> Do not try to reproduce their complete functionality. Instead, identify useful user-interface elements—such as search controls, filters, result cards, dashboards, charts, status indicators, and detail pages—and consider how a simpler version could support your own database.</p>
+          <ul class="resource-list">
+            <li><a href="files/page-layout.pdf" target="_blank" rel="noopener noreferrer">Web Page Layout and Wireframing slides</a></li>
+            <li><a href="https://www.canva.com/online-whiteboard/wireframes/" target="_blank" rel="noopener noreferrer">Canva Wireframe Tool</a> — create and collaborate on a website or app wireframe.</li>
+            <li><a href="http://organic.software/" target="_blank" rel="noopener noreferrer">Organic Software</a>
+              <ul class="lecture-companions">
+                <li><a href="http://www.sethpricestudio.com/interviewarchive/OrgSoftInterview.pdf" target="_blank" rel="noopener noreferrer">Interview with Seth Price about Organic Software (PDF)</a></li>
+              </ul>
+            </li>
+            <li><a href="https://www.cssdesignawards.com/" target="_blank" rel="noopener noreferrer">CSS Design Awards</a> — compare examples recognized for user interface, user experience, and innovation.</li>
+            <li><a href="https://duckdb.org/" target="_blank" rel="noopener noreferrer">DuckDB</a> — consider how a database-focused site organizes technical content and guides different audiences.</li>
+            <li><a href="https://thehoxton.com/" target="_blank" rel="noopener noreferrer">The Hoxton</a> — inspiration for the Last Resorts Hotel Group and transactional booking design.</li>
+            <li><a href="https://radar.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Radar</a> — inspiration for Cloud Nine Data Systems and dashboard and visualization design.</li>
+            <li><a href="https://www.icpsr.umich.edu/sites/ICPSR/find-data" target="_blank" rel="noopener noreferrer">ICPSR: Find Data</a> — inspiration for the Research Consortium and searchable, highly relational research information.</li>
+          </ul>
+          <h4>Short exercise: Identify useful interface elements</h4>
+          <ol>
+            <li>Explore the example associated with your project scenario and identify three interface elements that would help users find, understand, or update information.</li>
+            <li>For each element, note what database records or query results it would display or modify.</li>
+            <li>Choose one element to include in your wireframe and briefly explain how you would simplify it for the scope of this project.</li>
+          </ol>
+        </section>
+      </article>
+      <article class="panel">
+        <h2>Week 10: SQL Review and Joins</h2>
+        <section class="note-subsection" aria-labelledby="week-10-class-18">
+          <h3 id="week-10-class-18">Class 18: SQL Wildcards, Exercises, and Joins</h3>
           <p>First, review wildcard matching with the <code>LIKE</code> operator and revisit the exercises from the SQL Part I lecture slides used in Class 14.</p>
           <ul class="resource-list">
             <li><a href="files/class_14_sql_part_i.pdf" target="_blank" rel="noopener noreferrer">SQL Part I: complete lecture slides</a>
-              <ul class="lecture-companions" aria-label="Accompanying Class 17 SQL workspace">
-                <li><a href="https://edstem.org/us/courses/105050/workspaces/pXm2wb8ND341CHVbA8ovOCuBmZv8I2pg" target="_blank" rel="noopener noreferrer">SQL Part I: Class 17 EdStem workspace</a></li>
+              <ul class="lecture-companions" aria-label="Accompanying Class 18 SQL workspace">
+                <li><a href="https://edstem.org/us/courses/105050/workspaces/pdvMTNE0i0xnYCF3ur72ArKSxWe69Q3W" target="_blank" rel="noopener noreferrer">SQL Part I: Class 18 EdStem workspace</a></li>
               </ul>
             </li>
           </ul>
@@ -634,6 +676,114 @@
               </ul>
             </li>
           </ul>
+        </section>
+        <section class="note-subsection" aria-labelledby="week-10-class-19">
+          <h3 id="week-10-class-19">Class 19: SQL Part II</h3>
+          <figure class="note-figure">
+            <img src="files/sql_subquery.png" alt="Diagram showing a subquery nested inside its parent query." width="1400" height="538" loading="lazy">
+            <figcaption>A subquery is a nested or inner query contained within a parent query.</figcaption>
+          </figure>
+          <p>Continue working with SQL through aggregate functions, grouping and filtering results, subqueries, views, indexes, stored procedures, triggers, and transactions.</p>
+          <figure class="note-figure">
+            <img src="files/united_helpers_erd.png" alt="Entity-relationship diagram for the United Helpers database showing volunteers, assignments, tasks, packages, packing lists, items, task types, task statuses, and package types." width="1056" height="641" loading="lazy">
+            <figcaption>United Helpers database entity-relationship diagram.</figcaption>
+          </figure>
+          <ul class="resource-list">
+            <li><a href="files/sql_part_ii.pdf" target="_blank" rel="noopener noreferrer">SQL Part II: lecture slides</a>
+              <ul class="lecture-companions" aria-label="Accompanying SQL Part II workspace">
+                <li><a href="https://edstem.org/us/courses/105050/workspaces/pAA6Y6UIxFgIp6ay8vPqmYjMsocyXgB5" target="_blank" rel="noopener noreferrer">SQL Part II demo: EdStem workspace</a></li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+      </article>
+      <article class="panel">
+        <h2>Week 11: SQL Part II, Continued</h2>
+        <section class="note-subsection" aria-labelledby="week-11-class-20">
+          <h3 id="week-11-class-20">Class 20: Aggregate Functions, Subqueries, and Views</h3>
+          <p>Continue the SQL Part II lesson from Class 19. We will finish aggregate functions and grouped queries, practice using subqueries to answer questions in stages, and create views that save useful multi-table queries for reuse.</p>
+
+          <h4>Class goals</h4>
+          <ul>
+            <li>Use <code>COUNT()</code>, <code>SUM()</code>, <code>AVG()</code>, <code>MIN()</code>, and <code>MAX()</code> to summarize data.</li>
+            <li>Combine <code>GROUP BY</code>, <code>HAVING</code>, <code>ORDER BY</code>, and <code>LIMIT</code> to organize and filter aggregate results.</li>
+            <li>Distinguish <code>WHERE</code>, which filters rows before grouping, from <code>HAVING</code>, which filters groups after aggregation.</li>
+            <li>Build scalar and <code>IN</code> subqueries and connect the inner query's result to the outer query.</li>
+            <li>Create, query, alias columns in, and remove reusable views with <code>CREATE VIEW</code> and <code>DROP VIEW</code>.</li>
+          </ul>
+
+          <h4>United Helpers practice</h4>
+          <ol>
+            <li>Count the packages produced by each task, sort the counts from largest to smallest, and show only groups with more than one package.</li>
+            <li>Use a subquery to find the volunteer or volunteers who most recently completed an assignment.</li>
+            <li>Find the heaviest package, the least expensive item, and all packages that are heavier than the average package.</li>
+            <li>Use an <code>IN</code> subquery to find tasks associated with packages containing more than ten items.</li>
+            <li>Create a view that combines tasks, task types, packages, and package types; then query the view as if it were a table.</li>
+          </ol>
+
+          <h4>Class 20 challenge exercise</h4>
+          <p>Complete the following new challenges using the United Helpers database. For each challenge, submit the SQL query and its results. Use explicit <code>JOIN</code> conditions, give calculated columns meaningful aliases, and format monetary values to two decimal places.</p>
+          <ol>
+            <li>
+              <strong>Total value produced by each task:</strong> For every task that has produced at least one package with recorded contents, display the task code, task description, task status, number of packages, and total value of all items packed for that task. Calculate the value of each line item as <code>itemQuantity * itemValue</code>, then sort the tasks from greatest to least total value. Your solution must join at least five tables and use both <code>COUNT()</code> and <code>SUM()</code>.
+            </li>
+            <li>
+              <strong>Packages worth more than average:</strong> First calculate the total contents value of each package. Then use a subquery to find only the packages whose contents value is greater than the average contents value of all packages that have recorded contents. Display the package ID, package type, task description, and calculated contents value, ordered from greatest to least value. Do not type the average into the query manually.
+            </li>
+            <li>
+              <strong>Volunteers working on high-production tasks:</strong> Calculate the number of packages produced by each package-producing task and use a subquery to find the average of those task-level counts. Display each volunteer assigned to a task whose package count is greater than that average. Include the volunteer name, task description, and package count; include ties and avoid duplicate rows.
+            </li>
+          </ol>
+
+          <ul class="resource-list">
+            <li><a href="files/sql_part_ii.pdf" target="_blank" rel="noopener noreferrer">SQL Part II: lecture slides</a>
+              <ul class="lecture-companions" aria-label="Accompanying Class 20 SQL Part II workspace">
+                <li><a href="https://edstem.org/us/courses/105050/workspaces/pAA6Y6UIxFgIp6ay8vPqmYjMsocyXgB5" target="_blank" rel="noopener noreferrer">SQL Part II demo: EdStem workspace</a></li>
+              </ul>
+            </li>
+            <li><a href="files/unitedhelpers.db" download>United Helpers SQLite database for the Class 20 challenges</a></li>
+          </ul>
+
+          <p><strong>If time permits:</strong> Preview indexes, stored procedures, triggers, and transactions from the remaining SQL Part II slides.</p>
+        </section>
+        <section class="note-subsection" aria-labelledby="week-11-class-21">
+          <h3 id="week-11-class-21">Class 21: SQLite Parameterized Queries</h3>
+          <figure class="note-figure">
+            <a href="files/sql_parameterized_queries.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="files/class_21_parameterized_queries.png" alt="Title slide for SQLite Parameterized Queries, showing a SQLite expression diagram and the subtitle Using placeholders to separate SQL logic from data." width="1440" height="810" loading="lazy">
+            </a>
+            <figcaption>Parameterized queries use placeholders to separate SQL logic from data.</figcaption>
+          </figure>
+          <p>Build on our work with subqueries by using parameters, also called host or bind parameters, as placeholders for values supplied from outside the SQL statement. We will begin in the SQLite command-line shell and connect this technique to future Python and Flask database work.</p>
+
+          <h4>Class goals</h4>
+          <ul>
+            <li>Explain how a subquery calculates a value inside the database while a parameter supplies a value from outside the query.</li>
+            <li>Use anonymous positional placeholders such as <code>?</code> and explicitly numbered placeholders such as <code>?1</code> and <code>?2</code>.</li>
+            <li>Use readable named placeholders such as <code>:id</code>, <code>:code</code>, and <code>:status</code>.</li>
+            <li>Manage SQLite shell parameters with <code>.parameter init</code>, <code>.parameter set</code>, <code>.parameter list</code>, <code>.parameter unset</code>, and <code>.parameter clear</code>.</li>
+            <li>Recognize that parameters stand in for literal values, not table or column identifiers.</li>
+            <li>Describe how separating SQL structure from data helps prevent SQL injection and prepares queries for use in Python applications.</li>
+          </ul>
+
+          <h4>United Helpers practice</h4>
+          <ol>
+            <li>Set a positional parameter for a task code and retrieve the matching task description.</li>
+            <li>Use two positional parameters to filter a task by both task code and status.</li>
+            <li>Rewrite the queries with named parameters and compare their readability.</li>
+            <li>List, change, unset, and clear parameters in the SQLite shell.</li>
+            <li>Combine a parameter with a subquery so that one value comes from user input and another is calculated from database data.</li>
+          </ol>
+
+          <ul class="resource-list">
+            <li><a href="files/sql_parameterized_queries.pdf" target="_blank" rel="noopener noreferrer">SQLite Parameterized Queries: lecture slides</a>
+              <ul class="lecture-companions" aria-label="Accompanying Class 21 parameterized queries workspace">
+                <li><a href="https://edstem.org/us/courses/105050/workspaces/pc409URnl8dMDSuhHkteOneZVZrh2SC1" target="_blank" rel="noopener noreferrer">Parameterized Queries demo: EdStem workspace</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <p><strong>Looking ahead:</strong> In Python, values will be bound separately from SQL with calls such as <code>cursor.execute("SELECT * FROM task WHERE taskCode = ?", (task_code,))</code>. This is the pattern we will later use to accept input safely in a Flask interface.</p>
         </section>
       </article>
     </section>
