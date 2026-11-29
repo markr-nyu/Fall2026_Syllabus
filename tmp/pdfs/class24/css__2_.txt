@@ -1,0 +1,163 @@
+Introduction to Web Design   Cascading Style Sheets
+Introduction to Web Design   Cascading Style Sheets
+
+
+CSS                          CSS deﬁnes a web page’s appearance
+
+                             CSS separates style and content
+
+                             Consists of a plain text ﬁle with rules for the display of HTML
+                             elements
+
+                             Formatting includes fonts and colors as well as layout and
+                             position
+
+                             Can be created outside of your HTML and applied to multiple
+                             Web pages
+
+                             Well-formed HTML is important for your CSS to work properly
+Introduction to Web Design   Cascading Style Sheets
+
+
+CSS History                  Prior to CSS, Web pages were commonly styled with HTML
+                             tags and structured with tables
+
+                             This was both tedious and inefﬁcient
+
+                             Nine different style sheet languages were proposed, two were
+                             chosen as the foundation
+
+                             CSS Level 1 emerged as a W3C Recommendation in
+                             December 1996
+
+                             Browsers began to support CSS over the next few years
+Introduction to Web Design   Cascading Style Sheets
+
+
+CSS Application              CSS can be applied in three different ways to a web page:
+
+                             • In an external .css ﬁle
+
+                             • In the <head> section of an HTML document
+
+                             • Inline with HTML code
+Introduction to Web Design   Cascading Style Sheets
+
+
+CSS Rule Set                 Selector: Indicates which HTML element will be formatted
+
+                             Declaration block: Describes the formatting to apply
+
+                             Property/value pair: Speciﬁes format
+
+                             Style rules are separated by a semicolon
+
+                             h1 {
+                               color: green;
+                               background: yellow;
+                             }
+Introduction to Web Design                   Cascading Style Sheets
+
+
+Cascade                                      The principle of the “cascade” is applied when style rules are
+                                             in conﬂict
+
+                                             Three primary factors determine which style rule wins out:
+
+                                             • Inheritance
+
+                                             • Speciﬁcity
+
+                                             • Location
+
+
+
+ https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance
+Introduction to Web Design   Cascading Style Sheets
+
+
+Display Mode                 Elements in HTML are primarily “inline” or “block” elements.
+
+                             • An inline element allows content to ﬂow around its left and
+                             right sides.
+
+                             • A block element ﬁlls the entire line and nothing is displayed
+                             on its left or right side.
+
+                             The CSS display property allows you to specify the type of box
+                             used for an HTML element.
+Introduction to Web Design   Cascading Style Sheets
+
+
+CSS Box Model                In a web page, every element is rendered as a rectangular box.
+
+                             This box includes the following, changeable properties.
+
+                             • Content
+
+                             • Padding
+
+                             • Border
+
+                             • Margin
+Introduction to Web Design                                                                      Cascading Style Sheets
+
+
+                                                                                     margin
+
+
+
+                                                                                     padding
+                                                      r-            -------------,
+
+
+
+                                                                                                   width
+
+                                                                                     content
+                                                                height
+                                                      L    ______________                                  J
+
+
+
+
+                       L------------------------------~
+
+
+
+
+                                                                                               Palo Alto Research Center, Incorporated, Courtesy of the PARC CSS
+                                                                                                                                                            Library,
+                                                                                                                                                                  Box1970
+                                                                                                                                                                       Model
+                                                                                                                                                                          ca.
+Introduction to Web Design   Cascading Style Sheets
+
+
+Units of Length              There are two types of length units in CSS, relative and
+                             absolute.
+
+                             Relative units of length include:
+                             • em (relative to font size)
+                             • % (relative to the containing element)
+
+                             Absolute units of length include:
+                             • px (pixels)
+
+                             Alternatively speciﬁcations:
+                             • auto (browser calculates length)
+                             • inherit (from the parent element)
+Introduction to Web Design   Cascading Style Sheets
+
+
+CSS3                         CSS3 is the latest standard for CSS
+
+                             CSS2 is best supported
+
+                             CSS3 is still evolving but offers new features for designers and
+                             developers
+
+                             Modern browsers support many aspects of CSS3
+
+                             CSS3 is backwards compatible with CSS2
+

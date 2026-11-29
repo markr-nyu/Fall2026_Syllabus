@@ -1,0 +1,213 @@
+Let’s get started!
+Static Pages / Dynamic Pages
+                      SERVER
+
+
+
+
+      page.html       page.html        page.html
+
+
+
+
+    A static website is a group of self-contained,
+individual pages (or page), sent to the browser from
+           the server one-page-at-a-time.
+HTML, CSS, Javascript
+Three layers of web design:
+Structure, Style, Behavior
+BEHAVIOR
+Javascript
+
+
+
+
+PRESENTATION
+CSS             Three layers of web design
+Imagery
+
+
+
+
+STRUCTURE
+HTML markup
+Site planning
+Three layers of web design
+Three layers of web design
+Three layers of web design
+Three layers of web design
+HTML
+   Hyper Text
+       +
+Markup Language
+Hyper Text
+    Markup Language
+
+
+     A markup language is a
+       set of markup tags.
+
+  The purpose of the tags is to
+group and describe page content.
+Markup Language
+
+Without any markup to give your content structure, the
+browser renders unformatted and unstyled text, also
+known as “plain text”.
+Markup Language
+
+HTML tags give structure and meaning to your content.
+“Semantic markup” refers to the use of meaningful tags to
+describe content (e.g. using header tags for header content).
+Markup Language
+
+Once your content is marked up, the browser applies built-in
+default styles to the tags. While you can override these styles
+with css, your marked up, non-css styled document should be
+readable and have a clear hierarchy.
+doctype
+ html
+ head
+ body
+               EXCEPTION
+
+
+
+
+ <!DOCTYPE html>
+
+ The doctype is not actually a tag,
+but a declaration, telling the browser
+what kind of html you are using. The
+ doctype above declares HTML 5.
+<html></html>
+
+
+The <html> element defines
+the whole HTML document.
+    <head></head>
+
+The <head> element contains special
+  elements that instruct the browser
+where to find stylesheets, provide meta
+            info, and more.
+   <body></body>
+
+
+   The <body> element contains
+the document content (what is shown
+     inside the browser window).
+Nesting
+
+The use of our first three tags (html, head and body),
+introduces and important concept: Nesting, which is when
+tags “wrap” other tags. When you create markup, you should
+indicate nesting by indenting the nested tags with 2 spaces
+(preferred) or a tab.
+
+
+<html>
+  <head> </head>
+  <body>
+    <h1></h1>
+    <p></p>
+  </body>
+</html>
+Document Hierarchy: Parents, children and siblings
+
+Just as in a genealogy tree, the family hierarchy is described in
+terms of relationships. All elements in the document have a
+parent (up to ‘document’, which is at the top), and may have
+children (nested inside) or siblings (placed alongside).
+
+
+
+
+                      <parent x>
+
+                         <child and sibling y> </child and sibling y>
+
+                         <child and sibling z> </child and sibling z>
+
+                      </parent x>
+The ‘address’ of an element
+
+The document hierarchy provides us with an ‘address’ for each
+element.
+
+
+
+
+ in the div with class “client-text-container”, make all of the h2
+ elements orange and 24px.
+HTML Elements
+   Anatomy of an Element
+
+
+
+   <tag>Content</tag>
+
+   An HTML element includes both
+the HTML tag and everything between
+        the tag (the content).
+    Anatomy of an Element
+
+
+
+     <tag>Content</tag>
+
+     Tags normally come in pairs. The
+first tag is the start tag, and the second
+             tag is the end tag.
+ Anatomy of an Element
+
+
+
+<h1>Main Headline</h1>
+
+ HTML has a defined set of tag
+names (also called keywords) that
+   the browser understands.
+            The essential element tags
+
+Primary             Structural      Formatting
+Structure           Elements        Elements
+html                (block)         (inline)
+head                p               em
+body                br              i
+                    h1 – h6         strong
+Head                ul              b
+Elements            ol              q
+title               a               blockquote
+meta                img             (span)
+link                (div)
+   Anatomy of an Element
+
+
+
+<html lang=”en”></html>
+
+ Most elements can have attributes,
+which provides additional information
+         about the element.
+   Anatomy of an Element
+
+
+
+<div class=”left-nav”></div>
+
+  Attributes always follow the same
+ format: name=”value”. You can use
+    either single or double quotes.
+                The essential attributes
+
+
+
+link   <link rel=”stylesheet” type-”text/css” href=”stylesheet/styles.css”>
+
+
+img    <img src=”images/image.jpg” alt=”Sam”>
+
+
+a      <a href=”http://colum.edu”>My school</a>
+

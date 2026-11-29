@@ -1,0 +1,74 @@
+CSCI-UA.0060 - Assignment 5 Expected Results
+==============================================
+
+These results use the sample data supplied with the assignment database.
+Row order is only significant where the assignment explicitly requests sorting.
+
+1. Antibiotic containers available
+   100
+
+2. Phone does not start with 2; last name is not Jones
+   Gene Lewin
+
+3. Volunteers working on transporting tasks
+   George Brewer
+
+4. Unassigned tasks
+   Prepare 100 food packages
+   Take packages to the warehouse
+
+5. Package types containing some kind of bottle
+   food and water
+
+6. Items not in any packages
+   flashlight
+   bottle of aspirin
+   pack of bandages
+   bottle of antibiotics
+
+7. Tasks assigned to New Jersey volunteers
+   Prepare 20 children's packages
+   Prepare 100 water packages
+   Prepare 5,000 packages
+
+8. Volunteers who began assignments in the first half of 2021
+   Joan Simmons
+   Chris Jordan
+
+9. Volunteers assigned to tasks that include packing spam
+   Julie White
+   Gerry Banks
+
+10. Items worth exactly $100 in one package
+    Baby formula
+
+11. Distinct volunteers by task status, highest to lowest
+    open     4
+    closed   3
+    ongoing  2
+    pending  1
+
+    Grading note: COUNT(assignment.volunteerId), without DISTINCT, returns
+    closed = 4 because Chris Jordan has two closed-task assignments. The wording
+    asks for volunteers, so this key uses COUNT(DISTINCT volunteerId).
+
+12. Task with the heaviest set of packages
+    taskCode 106, totalWeight 308
+
+13. Tasks whose type is not packing
+    3
+
+14. Packed items touched by fewer than 3 distinct volunteers
+    can of spam
+    dried fruit
+    tent
+    men's coat
+    women's coat
+    sleeping bag
+
+15. Packages worth more than $100, lowest to highest
+    packageId 6     totalValue 150
+    packageId 2     totalValue 151
+    packageId 4     totalValue 350
+    packageId 10    totalValue 750
+    packageId 5     totalValue 1420

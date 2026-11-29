@@ -1,0 +1,82 @@
+Assignment 7 – Flask + SQLite Bookstore
+Overview
+In this assignment, you will take your existing Bookstore database project and turn it into a
+Flask web application.
+
+Example:
+
+https://edstem.org/us/courses/105050/workspaces/pI7sxUeWPBkAgUAnSyTId5g0xiDOS
+TXt
+
+​
+You already created the database structure and practiced SQL queries in the Python CLI.
+Now the goal is to connect that same database to Flask so your bookstore works as a
+dynamic website.​
+​
+Your site should load category and book data from SQLite, support search, and display
+individual book detail pages.
+
+
+Design and Originality
+Your site should not look identical to the demo.​
+​
+- Use your own categories and book data​
+- Customize layout, colors, spacing, or typography​
+- Make at least one noticeable visual improvement
+
+
+1. Reuse Your Existing Database
+Use your existing bookstore.db file.​
+​
+Verify in SQLite:​
+.tables​
+SELECT * FROM categories;​
+SELECT * FROM books;
+
+
+2. Connect Flask to SQLite
+Use a helper function:​
+​
+def get_db_connection():​
+  conn = sqlite3.connect('bookstore.db')​
+  conn.row_factory = sqlite3.Row​
+  return conn​
+​
+This allows access like book.title instead of book[2].
+
+
+3. Home Page
+Load categories from the database and pass them into your template.
+
+
+4. Category Page
+Replace Python list filtering with a SQL query using categoryId.
+
+
+5. Search Feature
+Create a POST route that searches book titles using a SQL LIKE query.
+
+
+6. Book Detail Page
+Create a route that loads a single book using its ID and displays full details.
+
+
+7. Additional Feature (Required)
+Add one new feature beyond the demo. Examples:​
+​
+- Edit Book page​
+- Sort books​
+- Filter by readNow​
+- Show books by author​
+- Featured book section
+
+
+Deliverables
+Submit your EdStem workspace containing:​
+- app.py​
+- bookstore.db​
+- templates/​
+- static/​
+​
+Your app must run without errors.
+

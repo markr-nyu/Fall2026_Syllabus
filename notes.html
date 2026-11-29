@@ -748,6 +748,10 @@
         </section>
         <section class="note-subsection" aria-labelledby="week-11-class-21">
           <h3 id="week-11-class-21">Class 21: SQLite Parameterized Queries</h3>
+          <ul class="resource-list">
+            <li><a href="sql-aggregate-practice.html" target="_blank" rel="noopener noreferrer">United Helpers aggregate query practice</a></li>
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/prHAJDHjYnWyMpY4BnMCFjgBXIZgZxgZ" target="_blank" rel="noopener noreferrer">Aggregate query practice: EdStem workspace</a></li>
+          </ul>
           <figure class="note-figure">
             <a href="files/sql_parameterized_queries.pdf" target="_blank" rel="noopener noreferrer">
               <img src="files/class_21_parameterized_queries.png" alt="Title slide for SQLite Parameterized Queries, showing a SQLite expression diagram and the subtitle Using placeholders to separate SQL logic from data." width="1440" height="810" loading="lazy">
@@ -784,6 +788,291 @@
           </ul>
 
           <p><strong>Looking ahead:</strong> In Python, values will be bound separately from SQL with calls such as <code>cursor.execute("SELECT * FROM task WHERE taskCode = ?", (task_code,))</code>. This is the pattern we will later use to accept input safely in a Flask interface.</p>
+        </section>
+      </article>
+      <article class="panel">
+        <h2>Week 12: Python and SQLite</h2>
+        <section class="note-subsection" aria-labelledby="week-12-class-22">
+          <h3 id="week-12-class-22">Class 22: Python + SQLite Demo</h3>
+          <figure class="note-figure">
+            <a href="files/class_22_python_sql.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="files/class_22_python_sql.png" alt="Title slide for the Python and SQLite demo, showing a parameterized cursor execute call." width="1440" height="810" loading="lazy">
+            </a>
+            <figcaption>Use Python's <code>sqlite3</code> module and parameterized queries to work safely with an SQLite database.</figcaption>
+          </figure>
+          <p>Connect the parameterized-query patterns from Class 21 to Python. The demo uses the United Helpers database to open a connection, execute SQL through a cursor, bind user-provided values to placeholders, and read or change database records.</p>
+
+          <h4>Demo topics</h4>
+          <ul>
+            <li>Open persistent and in-memory databases with <code>sqlite3.connect()</code>.</li>
+            <li>Use a context manager to handle database connections and transactions.</li>
+            <li>Run SQL with <code>cursor.execute()</code> and retrieve results with <code>fetchone()</code> and <code>fetchall()</code>.</li>
+            <li>Bind Python values to <code>?</code> placeholders using tuples or lists.</li>
+            <li>Build parameterized <code>SELECT</code> and <code>JOIN</code> queries from user input.</li>
+            <li>Perform parameterized <code>UPDATE</code>, <code>INSERT</code>, and <code>DELETE</code> operations.</li>
+          </ul>
+
+          <ul class="resource-list">
+            <li><a href="files/class_22_python_sql.pdf" target="_blank" rel="noopener noreferrer">Python + SQLite: demo slides</a>
+              <ul class="lecture-companions" aria-label="Accompanying Class 22 Python and SQLite workspace">
+                <li><a href="https://edstem.org/us/courses/105050/workspaces/pM0D9FEb0ff5gLUyfocPwRresoRiZS1n" target="_blank" rel="noopener noreferrer">Python + SQLite demo: EdStem workspace</a></li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+        <section class="note-subsection" aria-labelledby="week-12-class-23">
+          <h3 id="week-12-class-23">Class 23: Python Review and Web Foundations</h3>
+
+          <figure class="note-figure">
+            <a href="files/class_23_python_flask.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="files/class_23_python_flask.png" alt="Title slide for Python and Flask, showing the Python and Flask logos." width="1440" height="810" loading="lazy">
+            </a>
+            <figcaption>Connect Python, Flask, HTML, Jinja templates, and SQLite in a database-driven web application.</figcaption>
+          </figure>
+
+          <h4>Python and Flask review</h4>
+          <ul class="resource-list">
+            <li><a href="files/class_23_python_flask.pdf" target="_blank" rel="noopener noreferrer">Python and Flask: lecture slides</a>
+              <ul class="lecture-companions" aria-label="Accompanying Class 23 Python and Flask workspace">
+                <li><a href="https://edstem.org/us/courses/105050/workspaces/pnwcYFKu0DVpisoCXGmS7Jqf6r3YTOGu" target="_blank" rel="noopener noreferrer">Python and Flask demo: EdStem workspace</a></li>
+              </ul>
+            </li>
+            <li><a href="https://knowledge.kitchen/content/courses/database-design/notes/python-blast/" target="_blank" rel="noopener noreferrer">Python Review</a></li>
+            <li><a href="https://www.tutorialspoint.com/flask/index.htm" target="_blank" rel="noopener noreferrer">TutorialsPoint: Flask Tutorial</a></li>
+            <li><a href="https://www.linkedin.com/learning/flask-essential-training/passing-form-variables-to-other-routes-in-flask?u=2131553" target="_blank" rel="noopener noreferrer">LinkedIn Learning: Flask Essential Training</a></li>
+          </ul>
+
+          <h4>Class topics</h4>
+          <ul>
+            <li>Trace a browser request through Flask, Python, SQLite, Jinja, and the returned HTML response.</li>
+            <li>Create basic Flask routes and return text or complete HTML pages.</li>
+            <li>Use dynamic route parameters to pass values from a URL into Python.</li>
+            <li>Render reusable HTML templates with Jinja expressions and statements.</li>
+            <li>Query SQLite with a URL parameter and display the resulting record in a template.</li>
+            <li>Compare HTTP <code>GET</code> and <code>POST</code> requests and read form data in Flask.</li>
+          </ul>
+
+          <h4>Web foundations</h4>
+          <ol>
+            <li>
+              <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a>
+              <p><strong>Focus on:</strong> basic HTML structure, headings, the document title, images and the <code>alt</code> attribute, comments, links, and layout with <code>div</code> elements.</p>
+            </li>
+            <li>
+              <a href="https://www.geeksforgeeks.org/blogs/how-web-works-web-application-architecture-for-beginners/" target="_blank" rel="noopener noreferrer">GeeksforGeeks: How the Web Works</a>
+              <p><strong>Focus on:</strong> HTTP <code>GET</code> versus <code>POST</code>, client-side versus server-side processing, and URLs.</p>
+            </li>
+          </ol>
+        </section>
+      </article>
+      <article class="panel">
+        <h2>Week 13: HTML and CSS Foundations</h2>
+        <section class="note-subsection" aria-labelledby="week-13-class-24">
+          <h3 id="week-13-class-24">Class 24: HTML, CSS, Color, and Page Layout</h3>
+
+          <p>Build on the web foundations from Class 23 by separating a page into its three layers: HTML for structure, CSS for presentation, and JavaScript for behavior. This class focuses on well-formed semantic HTML and the CSS rules that control a page's appearance and layout.</p>
+
+          <h4>Opening review: Flask and SQLite</h4>
+          <figure class="note-figure">
+            <a href="https://edstem.org/us/courses/105050/workspaces/pOl0VQjqygTTPKJzENSprw14LjmuxLVH" target="_blank" rel="noopener noreferrer">
+              <img src="files/class_24_flask_sqlite_review.png" alt="EdStem workspace showing Flask routes and an SQLite query beside the rendered Python, Flask, and SQLite webpage." width="1586" height="992" loading="lazy">
+            </a>
+            <figcaption>Review the complete request flow from Flask routing and SQLite queries to a rendered Jinja template.</figcaption>
+          </figure>
+          <p>Begin class by reviewing how a database-driven Flask application connects browser requests to Python, Jinja templates, and SQLite.</p>
+          <ul class="resource-list">
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/pOl0VQjqygTTPKJzENSprw14LjmuxLVH" target="_blank" rel="noopener noreferrer">Flask routing, templating, and SQLite review: EdStem workspace</a></li>
+          </ul>
+          <ul>
+            <li>Trace requests through Flask routes and route parameters.</li>
+            <li>Pass data from Python into Jinja templates and render an HTML response.</li>
+            <li>Use Flask application code to query SQLite and communicate database results to a page.</li>
+          </ul>
+
+          <h4>HTML foundations</h4>
+          <ul>
+            <li>Compare static and dynamic pages and identify the roles of HTML, CSS, and JavaScript.</li>
+            <li>Use semantic markup to give page content structure and meaning.</li>
+            <li>Build a document with <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code>.</li>
+            <li>Recognize nesting and parent, child, and sibling relationships in the document hierarchy.</li>
+            <li>Write elements with start tags, end tags, content, and attributes such as <code>class</code>, <code>href</code>, <code>src</code>, and <code>alt</code>.</li>
+          </ul>
+
+          <h4>CSS foundations and visual styling</h4>
+          <ul>
+            <li>Apply CSS with an external stylesheet, a <code>&lt;style&gt;</code> element, or an inline <code>style</code> attribute.</li>
+            <li>Read a rule set as a selector followed by property-value declarations.</li>
+            <li>Resolve competing rules through inheritance, specificity, and source order.</li>
+            <li>Compare inline and block display modes and use the content, padding, border, and margin layers of the box model.</li>
+            <li>Specify colors with named values, <code>rgb()</code>, and hexadecimal triplets.</li>
+            <li>Choose font stacks, load custom fonts with <code>@font-face</code>, and style element backgrounds.</li>
+          </ul>
+
+          <h4>Planning and page layout</h4>
+          <ul>
+            <li>Plan a site's structure with wireframes, prototypes, and site maps before implementation.</li>
+            <li>Use the iterative sequence: think, design, implement, and revise.</li>
+            <li>Recognize floats as an older layout technique and compare CSS positioning modes.</li>
+            <li>Use Flexbox for one-dimensional arrangements and CSS Grid for overall page structure.</li>
+          </ul>
+
+          <h4>Class demos and deployment</h4>
+          <ul class="resource-list">
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/pDvSmg6kxcCo5iFFM7V1ofFw1Qgxl9E9" target="_blank" rel="noopener noreferrer">Mobile-first front-end demo: EdStem workspace</a></li>
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/pi9DbMvCStcGBmwObV6z2JdxiXpYI5Lq" target="_blank" rel="noopener noreferrer">Python, SQLite, and Flask demo: EdStem workspace</a></li>
+            <li><a href="https://mark3114.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Deployed Zoo Flask application</a></li>
+            <li><a href="https://www.pythonanywhere.com/pricing/" target="_blank" rel="noopener noreferrer">PythonAnywhere hosting plans and free Beginner account</a>
+              <p>PythonAnywhere was used to deploy the Zoo app because its limited Beginner tier supports one hosted web application at no cost.</p>
+            </li>
+          </ul>
+
+          <ul class="resource-list">
+            <li><a href="files/class_24_html_foundations.pdf" target="_blank" rel="noopener noreferrer">HTML foundations: lecture slides</a></li>
+            <li><a href="files/class_24_css_foundations.pdf" target="_blank" rel="noopener noreferrer">CSS foundations: lecture slides</a></li>
+            <li><a href="files/class_24_css_color_font_background.pdf" target="_blank" rel="noopener noreferrer">CSS color, fonts, and backgrounds: lecture slides</a></li>
+            <li><a href="files/class_24_page_layout.pdf" target="_blank" rel="noopener noreferrer">Wireframing and CSS page layout: lecture slides</a></li>
+          </ul>
+        </section>
+      </article>
+      <article class="panel">
+        <h2>Week 14: CRUD, HTML Forms, and NoSQL</h2>
+        <section class="note-subsection" aria-labelledby="week-14-class-25">
+          <h3 id="week-14-class-25">Class 25: CRUD and HTML Forms</h3>
+
+          <figure class="note-figure">
+            <img src="files/crud.png" alt="CRUD diagram showing a Create button adding a new item, a list for reading items, edit controls for updating items, and trash controls for deleting items." width="1400" height="809">
+            <figcaption>Create, read, update, and delete are the four basic operations used to manage persistent data.</figcaption>
+          </figure>
+          <p>In computer programming, <strong>create, read, update, and delete (CRUD)</strong> are the four basic operations of persistent storage. CRUD also describes user-interface conventions that help people view, search, and change information through computer-based forms and reports.</p>
+          <p><a href="https://medium.com/geekculture/crud-operations-explained-2a44096e9c88" target="_blank" rel="noopener noreferrer">CRUD Operations Explained</a></p>
+
+          <h4>Connecting CRUD to a web application</h4>
+          <ul>
+            <li><strong>Create:</strong> submit a form that inserts a new database record.</li>
+            <li><strong>Read:</strong> query stored records and display them in a page or report.</li>
+            <li><strong>Update:</strong> load an existing record into a form, then save the revised values.</li>
+            <li><strong>Delete:</strong> remove a selected record after confirming the intended action.</li>
+          </ul>
+
+          <h4>CRUD vs. REST and HTTP methods</h4>
+          <p><strong>CRUD describes what an application does with stored data; REST describes how a web application or API is organized around resources.</strong> They overlap, but they are not the same concept and do not map perfectly one-to-one.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>CRUD operation</th>
+                  <th>SQL</th>
+                  <th>Common HTTP method</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Create</td>
+                  <td><code>INSERT</code></td>
+                  <td><code>POST</code> or sometimes <code>PUT</code></td>
+                </tr>
+                <tr>
+                  <td>Read</td>
+                  <td><code>SELECT</code></td>
+                  <td><code>GET</code></td>
+                </tr>
+                <tr>
+                  <td>Update</td>
+                  <td><code>UPDATE</code></td>
+                  <td><code>PUT</code>, <code>PATCH</code>, or sometimes <code>POST</code></td>
+                </tr>
+                <tr>
+                  <td>Delete</td>
+                  <td><code>DELETE</code></td>
+                  <td><code>DELETE</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>HTML forms directly support only <code>GET</code> and <code>POST</code>. A Flask application can therefore use <code>POST</code> form submissions for create, update, or delete actions, while APIs and JavaScript clients may also send <code>PUT</code>, <code>PATCH</code>, and <code>DELETE</code> requests.</p>
+          <p><a href="https://nordicapis.com/crud-vs-rest-whats-the-difference/" target="_blank" rel="noopener noreferrer">Nordic APIs: CRUD vs. REST - What's the Difference?</a></p>
+
+          <h4>HTML forms</h4>
+          <p>Use forms as the primary way to collect user input and connect browser actions to Flask routes and database operations.</p>
+          <ul>
+            <li>Build a form with <code>&lt;form&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code>, and a submit control.</li>
+            <li>Choose between <code>GET</code> and <code>POST</code> based on whether a request retrieves information or submits a change.</li>
+            <li>Use an input's <code>id</code> to associate it with a label and its <code>name</code> to identify the value sent to the server.</li>
+            <li>Select appropriate input types and organize forms with accessible HTML and CSS layout.</li>
+          </ul>
+          <ul class="resource-list">
+            <li><a href="files/class_25_html_forms.pdf" target="_blank" rel="noopener noreferrer">HTML Forms: lecture slides</a></li>
+            <li><a href="files/class_25_http_requests.pdf" target="_blank" rel="noopener noreferrer">HTTP Requests with Flask: lecture slides</a>
+              <p>Trace the request-response cycle and compare how Flask receives <code>GET</code> query parameters through <code>request.args</code> and <code>POST</code> form values through <code>request.form</code>, then passes results into a Jinja template.</p>
+            </li>
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/p6E4cYRQ7Aibcf4yHuKIgMPZhU3g6ZF5" target="_blank" rel="noopener noreferrer">GET and POST with Flask: EdStem code workspace</a>
+              <p>Companion code for comparing URL query parameters with submitted form data and tracing each value through its Flask route.</p>
+            </li>
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/pu0dIgwEsaXX2yYhdz35ngDxkHpa7Nn3" target="_blank" rel="noopener noreferrer">HTML form input and data-flow demo: EdStem workspace</a>
+              <p><strong>Illustration only:</strong> This front-end JavaScript demo shows how a value moves from a form field into application code. It is intended to make the data flow visible; the Flask version will send form data to a server-side route for processing.</p>
+            </li>
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/pi9DbMvCStcGBmwObV6z2JdxiXpYI5Lq" target="_blank" rel="noopener noreferrer">Zoo form with Python, Flask, and SQLite: EdStem workspace</a>
+              <p><strong>Full-stack extension:</strong> Follow the form data from the browser to a Flask route, process it with Python, and use it in an SQLite database operation.</p>
+            </li>
+            <li><a href="https://mark3114.pythonanywhere.com/feedback" target="_blank" rel="noopener noreferrer">Deployed Zoo feedback form</a>
+              <p>Use the live application to submit form data and observe the deployed version of the Zoo form workflow.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="note-subsection" aria-labelledby="week-14-class-26">
+          <h3 id="week-14-class-26">Class 26: Big Data, NoSQL, Mongita DB</h3>
+
+          <h4>Opening video</h4>
+          <p><a href="https://www.youtube.com/watch?v=jBlAKoMkjWs" target="_blank" rel="noopener noreferrer">Watch the Big Data opening video on YouTube</a>.</p>
+
+          <h4>Big Data and NoSQL</h4>
+          <p>Begin with the limits of using relational databases for every problem, then examine how scale, speed, diverse structures, data quality, and business value motivate additional database models.</p>
+          <ul>
+            <li>Compare the strengths of an RDBMS with the tradeoffs made by large-scale data platforms.</li>
+            <li>Use the five V's - volume, velocity, variety, veracity, and value - to describe a Big Data problem.</li>
+            <li>Understand NoSQL as “Not Only SQL,” not as a universal replacement for relational databases.</li>
+            <li>Distinguish document, graph, column-oriented, and key-value database models.</li>
+            <li>Connect MongoDB's document model to Mongita, an embedded database with a MongoDB-like interface.</li>
+          </ul>
+          <ul class="resource-list">
+            <li><a href="files/class_26_big_data.pdf" target="_blank" rel="noopener noreferrer">Big Data and NoSQL: lecture slides</a></li>
+          </ul>
+
+          <h4>Wrapped exercise</h4>
+          <p>Apply the Big Data concepts to a familiar system: decide which parts of a Spotify-like platform fit relational storage and which require NoSQL or distributed data processing.</p>
+          <ul class="resource-list">
+            <li><a href="files/class_26_wrapped_exercise.pdf" target="_blank" rel="noopener noreferrer">Spotify Wrapped and Big Data: class exercise</a></li>
+          </ul>
+
+          <h4>SQL and NoSQL</h4>
+          <figure class="note-figure">
+            <img src="files/class_26_sql_vs_nosql.png" alt="Comparison of SQL relational database systems and an OLAP cube with NoSQL key-value, graph, document, and column-store database models." width="2006" height="1208" loading="lazy">
+            <figcaption>SQL uses relational structures, while NoSQL includes several database models designed for different data shapes and access patterns.</figcaption>
+          </figure>
+          <p>SQL and NoSQL represent two distinct approaches to database management, each with its own strengths and weaknesses. The choice between them depends heavily on the specific requirements of an application or project.</p>
+          <p><strong>SQL databases (relational databases)</strong> organize structured data into related tables governed by a defined schema. <strong>NoSQL databases</strong> include key-value, graph, document, and column-store models that provide different forms of flexibility and scalability.</p>
+
+          <h4>Mongita and Python</h4>
+          <p>Use Mongita as an embedded document database with a commonly used subset of the MongoDB/PyMongo interface. Like SQLite, Mongita can run without a separate database server and can store data on disk or in memory.</p>
+          <ul>
+            <li>Connect Python to a Mongita database and select a collection.</li>
+            <li>Insert one document or many documents.</li>
+            <li>Retrieve, update, and delete documents.</li>
+            <li>Filter documents with comparison and logical operators.</li>
+            <li>Retrieve one, some, or all matching documents and count the results.</li>
+          </ul>
+          <ul class="resource-list">
+            <li><a href="files/class_26_mongita_python.pdf" target="_blank" rel="noopener noreferrer">MongoDB, Mongita, and Python: lecture slides</a></li>
+            <li><a href="https://edstem.org/us/courses/105050/workspaces/pFb8FUE3dgLpgzbPwg886DBHBembU3be" target="_blank" rel="noopener noreferrer">Mongita and Python demo: EdStem workspace</a>
+              <p>Practice document-database CRUD operations and queries in Python using the patterns from the slides.</p>
+            </li>
+          </ul>
+
+          <h4>Closing comparison: SQL vs. MongoDB</h4>
+          <p>End the class by comparing fixed-schema SQL tables with JSON-like MongoDB collections and tracing how an existing Flask application changes when SQLite rows and parameterized SQL queries are replaced by Mongita documents and key-value queries.</p>
+          <ul class="resource-list">
+            <li><a href="files/class_26_sql_vs_mongodb.pdf" target="_blank" rel="noopener noreferrer">SQL vs. MongoDB: closing presentation</a></li>
+          </ul>
         </section>
       </article>
     </section>

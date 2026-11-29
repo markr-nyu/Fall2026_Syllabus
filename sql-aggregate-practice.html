@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guided SQL final review using the United Helpers database.">
+  <title>CSCI-UA-60 | SQL Final Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="site-title" href="index.html">
+        <span class="course-number">CSCI-UA-60</span>
+        <span>Database Design and Web Implementation</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Syllabus</a><a href="notes.html">Class Notes</a><a href="assignments.html">Assignments</a><a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-heading practice-heading">
+      <div class="container">
+        <p class="eyebrow">SQL Final Review</p>
+        <h1>United Helpers Query Practice</h1>
+        <p class="intro">Work together to articulate the data and logic needed for each result. After the class agrees on an approach, we will examine the query.</p>
+      </div>
+    </section>
+
+    <section class="container practice-layout">
+      <aside class="panel practice-sidebar" aria-labelledby="work-method-heading">
+        <p class="tag">Before You Begin</p>
+        <h2 id="work-method-heading">Questions to ask</h2>
+        <ol class="step-list compact-steps">
+          <li><span>1</span><p>What should each row of the result represent?</p></li>
+          <li><span>2</span><p>Which values must the result display?</p></li>
+          <li><span>3</span><p>Where is each value stored?</p></li>
+          <li><span>4</span><p>Which tables and joins are needed?</p></li>
+          <li><span>5</span><p>What filtering, aggregation, grouping, and sorting logic will produce the result?</p></li>
+        </ol>
+        <div class="concept-card">
+          <h3>Question families</h3>
+          <p><strong>Core practice:</strong> one grouping level</p>
+          <p><strong>Subquery practice:</strong> calculate a comparison value, then use it</p>
+        </div>
+      </aside>
+
+      <div class="practice-main">
+        <section class="panel workshop-intro" aria-labelledby="goal-heading">
+          <p class="tag">How to Use This Page</p>
+          <h2 id="goal-heading">Explain the logic before seeing the query</h2>
+          <p>For each scenario, we will identify the required data, locate it in the database, and describe how the query should combine, filter, group, and summarize it. Once we can explain the complete approach in words, the instructor will share the SQL query.</p>
+          <p class="callout"><strong>Workshop goal:</strong> You do not need to write the finished SQL. Be ready to explain what each stage of the query must accomplish and why.</p>
+        </section>
+
+        <section class="practice-section-heading" aria-labelledby="core-heading">
+          <p class="tag">Part I</p><h2 id="core-heading">Core final-exam practice</h2>
+          <p>Discuss the planning questions for each scenario. Each requires only one level of grouping; no subqueries are needed.</p>
+        </section>
+
+        <article class="panel challenge-card" aria-labelledby="challenge-1-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">1</span><div><p class="tag">GROUP BY + HAVING</p><h2 id="challenge-1-heading">Packages with more than 12 units</h2></div></div>
+          <p class="question-text">Which packages contain a total quantity of more than 12 units? Display the package ID and total number of units, sorted from greatest to least quantity.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Where are package IDs and item quantities stored?</li><li>What should one row of the result represent?</li><li>Which aggregate function will calculate the units in each package?</li><li>After calculating those totals, how should we keep only totals greater than 12 and sort the results?</li></ul></details>
+        </article>
+
+        <article class="panel challenge-card" aria-labelledby="challenge-2-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">2</span><div><p class="tag">JOIN + COUNT</p><h2 id="challenge-2-heading">Volunteers assigned to each status</h2></div></div>
+          <p class="question-text">How many different volunteers are assigned to tasks with each status? Display the status name and number of volunteers, sorted from highest to lowest count.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Which table stores status names? Which table connects a task to its status?</li><li>Where are volunteer-to-task assignments stored, and how can these tables be joined?</li><li>What should one result row represent?</li><li>What must be counted, and could the same volunteer appear more than once for a status?</li></ul></details>
+        </article>
+
+        <article class="panel challenge-card" aria-labelledby="challenge-3-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">3</span><div><p class="tag">ORDER BY + LIMIT</p><h2 id="challenge-3-heading">Top three package-producing tasks</h2></div></div>
+          <p class="question-text">What are the three tasks that produced the most packages? Display the task description and number of packages.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Where are task descriptions stored? Where is each produced package associated with a task?</li><li>How should those tables be connected?</li><li>Which aggregate function will measure how many packages each task produced?</li><li>How can sorting and limiting return only the top three?</li></ul></details>
+        </article>
+
+        <article class="panel challenge-card" aria-labelledby="challenge-4-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">4</span><div><p class="tag">DISTINCT + Multiple Joins</p><h2 id="challenge-4-heading">Volunteers who packed bottles</h2></div></div>
+          <p class="question-text">Which volunteers have been assigned to tasks that produced packages containing an item with “bottle” in its description? Display each volunteer name once in alphabetical order.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Where are volunteer names, task assignments, package contents, and item descriptions stored?</li><li>How can we connect a volunteer to an item inside a package produced by that volunteer’s task?</li><li>What condition identifies descriptions containing “bottle”?</li><li>Why might the same volunteer appear multiple times, and how can the result show each volunteer once?</li></ul></details>
+        </article>
+
+        <article class="panel challenge-card" aria-labelledby="challenge-5-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">5</span><div><p class="tag">SUM + Calculated Value</p><h2 id="challenge-5-heading">Packages worth more than $100</h2></div></div>
+          <p class="question-text">Which packages have a total contents value greater than $100? Calculate each line value as <code>itemQuantity * itemValue</code>. Display the package ID and total contents value, sorted from lowest to highest value.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Where are item quantity and item value stored, and which key connects those tables?</li><li>How do we calculate the value of one line in a package?</li><li>Which aggregate function combines all line values for one package?</li><li>Should the “greater than $100” condition be applied before or after aggregation? How should the results be sorted?</li></ul></details>
+        </article>
+
+        <article class="panel challenge-card" aria-labelledby="challenge-6-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">6</span><div><p class="tag">SUM + ORDER BY + LIMIT</p><h2 id="challenge-6-heading">Task with the greatest package weight</h2></div></div>
+          <p class="question-text">Which task produced the greatest total package weight? Display the task code, task description, and combined package weight.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Where are task details and package weights stored?</li><li>How are packages connected to the task that produced them?</li><li>Which aggregate function gives the combined weight for each task?</li><li>How can the query select the single greatest total?</li></ul></details>
+        </article>
+
+        <article class="panel challenge-card" aria-labelledby="challenge-7-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">7</span><div><p class="tag">Four Tables + COUNT</p><h2 id="challenge-7-heading">Most active volunteer on packing tasks</h2></div></div>
+          <p class="question-text">Which volunteer has been assigned to the greatest number of packing tasks? Display the volunteer name and number of packing-task assignments.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Where are volunteer names, assignments, tasks, and task types stored?</li><li>How should those tables be connected?</li><li>At what point should the data be limited to packing tasks?</li><li>What should be counted for each volunteer, and how can we return only the greatest count?</li></ul></details>
+        </article>
+
+        <section class="practice-section-heading subquery-heading" aria-labelledby="subquery-heading">
+          <p class="tag">Part II</p><h2 id="subquery-heading">Subquery practice</h2>
+          <p>For each scenario, identify the single value the inner query must calculate and explain how the outer query will use it.</p>
+        </section>
+
+        <article class="panel challenge-card subquery-card" aria-labelledby="challenge-8-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">8</span><div><p class="tag">Scalar Subquery</p><h2 id="challenge-8-heading">Packages heavier than average</h2></div></div>
+          <p class="question-text">Which packages weigh more than the average weight of all packages? Display the package ID, package weight, and package type, sorted from greatest to least weight. Do not type the average into the query manually.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Which table and aggregate function can produce the average package weight?</li><li>What single value will the inner query return?</li><li>Which rows should the outer query compare with that value?</li><li>Where is the package type name stored, and how should the final results be sorted?</li></ul></details>
+        </article>
+
+        <article class="panel challenge-card subquery-card" aria-labelledby="challenge-9-heading">
+          <div class="challenge-header"><span class="challenge-number" aria-hidden="true">9</span><div><p class="tag">Aggregate Compared with Subquery</p><h2 id="challenge-9-heading">Tasks producing more packages than Task 106</h2></div></div>
+          <p class="question-text">Which tasks produced more packages than Task 106? Display each qualifying task’s code, description, and package count, sorted from greatest to least count. Do not type Task 106’s package count into the query manually.</p>
+          <details class="hint-box"><summary>Discuss the query logic</summary><ul><li>Where can we determine how many packages Task 106 produced?</li><li>What single value should the inner query return?</li><li>What must the outer query count and group for every task?</li><li>Because we are comparing grouped counts, should the comparison occur in <code>WHERE</code> or <code>HAVING</code>? How should the results be sorted?</li></ul></details>
+        </article>
+
+        <section class="panel reflection-card" aria-labelledby="reflection-heading">
+          <p class="tag">Exit Check</p><h2 id="reflection-heading">Articulate the approach</h2>
+          <ol><li>Before writing SQL, how do you determine which tables a question requires?</li><li>How do you decide what to group by and which aggregate function to use?</li><li>When should an aggregate condition use <code>HAVING</code> instead of <code>WHERE</code>?</li><li>In Questions 8 and 9, what value does the inner query return and how does the outer query use it?</li></ol>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>CSCI-UA-60 Database Design and Web Implementation</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

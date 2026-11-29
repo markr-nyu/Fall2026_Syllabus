@@ -1,0 +1,133 @@
+Introduction to Web   Web Page
+Design                Layout
+Introduction to Web   Web Page
+Design                Layout
+                      Website wireframing allows you to plan the layout of your
+Wireframing
+                      website.
+
+                      It is the process of making design decisions before they are
+                      implemented.
+
+                      Wireframing can range from a simple skeletal framework to a
+                      detailed mockup of each page.
+
+                      Spending time planning your site makes coding easier.
+ Introduction to Web    Web Page
+ Design                 Layout
+
+
+
+
+https://www.figma.com
+Introduction to Web   Web Page
+Design                Layout
+                      Here is an approach to wireframing that can be adapted to a
+Wireframing and
+                      variety of design projects.
+Prototyping
+                      •Think
+
+                      •Design
+
+                      •Implement
+
+                      •Revise
+
+                      This sequence can be looped through as necessary.
+Introduction to Web   Web Page
+Design                Layout
+
+Site
+Map
+
+
+
+
+https://octopus.do/
+Introduction to Web   Web Page
+Design                Layout
+                      There are several ways to design the layout of a web page
+Page
+                      with CSS.
+Layout
+                      •CSS ﬂoat property
+
+                      •CSS positioning
+
+                      •CSS ﬂexible box
+
+                      •CSS grid
+Introduction to Web                      Web Page
+Design                                   Layout
+                                         The CSS ﬂoat property allows you to position block elements
+CSS Float
+                                         inline
+Property
+                                         This means that any element, block or inline, can be
+                                         positioned alongside another element
+
+                                         The CSS ﬂoat property is an outmoded technique of web
+                                         page layout
+
+
+
+
+ https://i6.cims.nyu.edu/~mr6465/web_design/nyc/
+Introduction to Web                                                      Web Page
+Design                                                                   Layout
+                                                                         The CSS position property speciﬁes the type of positioning
+CSS
+                                                                         used for an element on a page.
+Positioning
+                                                                         static
+                                                                         Default document ﬂow
+
+                                                                         absolute
+                                                                         Element is positioned relative to its ﬁrst positioned (not static)
+                                                                         parent element
+
+                                                                         fixed
+                                                                         Element is positioned relative to the browser window
+
+                                                                         relative
+https://i6.cims.nyu.edu/~mr6465/web_design/layout/css-positioning.html
+                                                                         Element is positioned relative to its normal position
+
+                                                                         sticky
+                                                                         Positioned based on the user’s scroll position
+Introduction to Web                                             Web Page
+Design                                                          Layout
+                                                                Use the CSS Flexible Box Layout Module (Flexbox)
+CSS Flexible
+                                                                for arranging items along one axis.
+Box
+                                                                Flexbox consists of ﬂexible containers and ﬂexible items
+                                                                within.
+
+                                                                A ﬂex container expands items to ﬁll available free space or
+                                                                shrinks them to prevent overﬂow.
+
+                                                                In practice, ﬂexbox can accommodate different screen sizes
+                                                                and different display devices more easily than the CSS ﬂoat
+                                                                property.
+
+
+  https://i6.cims.nyu.edu/~mr6465/web_design/layout/airports-main-2/
+Introduction to Web                                      Web Page
+Design                                                   Layout
+
+CSS                                                      Web pages are often laid out using grid systems.
+
+Grid                                                     CSS grids are intended to make this process more intuitive by
+                                                         deﬁning a grid and then specifying where content should be
+                                                         placed within it.
+
+                                                         The CSS Grid Layout Module can be used for the overall
+                                                         structure of a page.
+
+
+
+
+https://i6.cims.nyu.edu/~mr6465/web_design/layout/seasons2/
+

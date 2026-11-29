@@ -1,0 +1,59 @@
+Guidelines for Using Generative AI for this
+assignment
+Use Generative AI as a research and coding assistant to enhance your understanding, rather
+than treating it as a paid transaction to complete assignments on your behalf.
+
+   ●​ Generate code in small, focused chunks. Use specific and detailed prompts informed
+      by lectures, demos, workshops, and readings.
+          ○​ Recommended Prompt: "I need a Flask route for book_details.html that
+              executes a parameterized SQL query using a user-selected variable."
+          ○​ Avoid Vague Prompts: "I need a bookstore app (maybe about music) using
+              Flask and Python."
+          ○​ Rationale: Broad or imprecise prompts often produce fragile, poorly structured
+              code that requires extensive refactoring even for minor changes.
+
+   ●​ Write foundational code yourself. Use AI to complement your work rather than start
+      from scratch. Active coding reinforces key concepts, improves retention, and builds
+      transferable skills. I do this myself, and practice manually writing patterns I notice I am
+         unclear and shaky with. It reminds me of when I was learning to play drums and my
+         teacher would give me simple beat patterns to play over and over again.
+
+
+
+
+                ○​ Recommended Approach: "Here is the Jinja for-loop I am using to display
+                   multi-row results. Can you walk me through integrating it and check for syntax
+                   issues?"
+●​
+
+     HTML‎
+     {% for a in animals %}
+       <div class="animal-card">
+         <img src="{{ url_for('static', filename='images/' + a.image) }}"
+     alt="{{ a.name }}">
+         <h2>{{ a.name }}</h2>
+      <p><strong>{{ a.species }}</strong></p>
+         <p>{{ a.habitat }}</p>
+       </div>
+     {% endfor %}
+
+
+
+                ○​ Rationale: This ensures you maintain control over application design and scope.
+                   Fully AI-generated code tends to be overly complex, poorly tailored to project
+                   requirements, and may not meet code review standards.
+
+      ●​ Use AI as a learning accelerator. Pause to ask AI to explain unfamiliar concepts or
+         generate focused examples. This helps learn new frameworks, articulate code logic
+         clearly, and troubleshoot errors effectively. In the past, we could only use Google and
+         StackOverflow, and sometimes poorly relevant documentation examples.
+
+      ●​ Verify the generated code against your knowledge and other examples. LLM’s
+         reason through average responses and often neglect other valid implementations. Make
+         sure the output matches your context and knowledge. In my experience, the quality and
+         utility of AI generated code largely reflects the decisions made by the author (you).
+●​ Important Note: You will be required to write unassisted code during exams,
+   workshops, demos, and discussions. Use AI strategically to deepen your understanding
+   of dynamic Python and Flask web development while building on your foundational
+   knowledge of databases, normalization, and SQL cultivated throughout the semester.
+
